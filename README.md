@@ -42,7 +42,7 @@ Python EXE Compiler is a desktop application designed to simplify the process of
 ### 1. Clone the repository
 
 ```powershell
-git clone https://github.com/rust-devil/python-exe-compiler.git
+git clone https://github.com/rudradevil619-byte/python-code--exe
 cd python-exe-compiler
 ```
 
